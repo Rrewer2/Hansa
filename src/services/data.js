@@ -888,7 +888,7 @@ export const bellhousingData = [
   { title: "HKPK400050700", size: 200, holePattern: "kołnierz dwuotworowy 181", pump: "HKPFE52" },
   { title: "HKPK450032300", size: 225, holePattern: "kołnierz dwuotworowy 181", pump: "HKPVPC50" },
 
-  { title: "K-TH3-100E-K3VL4", size: 180, holePattern: "Ø180 - Ø125", pump: "K-K3VL45,HKK3VL045", addition: { coupling1: { title: "K-OMT4075D34-K3V" }, coupling2: { title: "K-OMT4080C47-K3V" }, coupling3: { title: "K-POL-4-K3VL45" } } },
+  { title: "K-TH3-100E-K3VL4", size: 132, holePattern: "Ø140 - Ø100", pump: "K-K3VL45,HKK3VL045", addition: { coupling1: { title: "K-OMT4075D34-K3V" }, coupling2: { title: "K-OMT4080C47-K3V" }, coupling3: { title: "K-POL-4-K3VL45" } } },
   { title: "K-L35C-125C-K3VL", size: 180, holePattern: "Ø180 - Ø125", pump: "K-K3VL80,HKK3VL080", addition: { coupling1: { title: "K-OMT5050D43-K3V" }, coupling2: { title: "K-OMT5110C54-K3V" }, coupling3: { title: "K-POL-5-K3VL80" } } },
 ];
 
